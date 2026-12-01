@@ -1,0 +1,14 @@
+[project]
+name = "SimonFlanker"
+version = "1.0"
+requires-python = ">=3.10,<3.15"
+dependencies = [
+    "klibs",
+    "sr-research-pylink",
+]
+
+[dependency-groups]
+dev = []
+
+[tool.uv.sources]
+klibs = { git = "https://github.com/a-hurst/klibs", rev = "6ffe2e4be6f27ac51071cfa5d279e748cd42a66b" }
