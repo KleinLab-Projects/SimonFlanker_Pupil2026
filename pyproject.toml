@@ -11,4 +11,4 @@ dependencies = [
 dev = []
 
 [tool.uv.sources]
-klibs = { git = "https://github.com/a-hurst/klibs", rev = "6ffe2e4be6f27ac51071cfa5d279e748cd42a66b" }
+klibs = { git = "https://github.com/a-hurst/klibs", rev = "5059063cd1c196fc52753bfefcbb63b5641e2e05" }

@@ -170,11 +170,9 @@ class SimonFlanker(klibs.Experiment):
             self.flanker_shape = self.dots_col["neutral"]
 
         # Do drift correct before starting the trial
-        fill()
-        blit(self.dots_col['drift'], 5, P.screen_c)
-        self.draw_clock()
-        flip()
-        self.el.drift_correct(draw_target=False)
+        self.el.drift_correct(
+            target=self.dots_col['drift'], bg_callback=self.draw_clock
+        )
 
 
     def trial(self):
